@@ -10,6 +10,10 @@ export class CreateTaskDto {
   @IsOptional()
   description?: string;
 
+  @IsEnum(TaskStatus)
+  @IsOptional()
+  status?: TaskStatus;
+
   @IsUUID()
   @IsOptional()
   assignedUserId?: string;
